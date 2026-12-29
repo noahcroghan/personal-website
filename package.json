@@ -25,16 +25,16 @@
     "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.10.3",
     "shx": "^0.4.0",
-    "stylelint": "^18.2.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-standard": "^41.1.0",
     "subset-font": "^2.10.0",
     "typescript": "npm:@typescript/typescript6@^6.0.2",
-    "typescript-eslint": "^8.76.0",
-    "vite": "^8.4.4"
+    "typescript-eslint": "^8.77.0",
+    "vite": "^8.4.6"
   },
   "dependencies": {
-    "@fontsource/space-mono": "^5.3.1",
+    "@fontsource/space-mono": "^6.0.0",
     "bootstrap-icons": "^1.13.2"
   }
 }
